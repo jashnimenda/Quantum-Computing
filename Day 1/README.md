@@ -19,7 +19,7 @@ Main Parts Visible:
 
 The IBM Quantum Platform is a cloud workspace where users can design quantum circuits visually or with code and run them on simulators or real IBM quantum hardware.
 
-![IBM Quantum Platform](IBM20Quantum%20Platform.png)
+![IBM Quantum Platform](IBM_Quantum_Platform.png)
 
 Key Sections Explored:
 * Circuit Composer (Where Circuits Are Built): A drag-and-drop visual grid with horizontal lines representing **qubits** (`q[0]`, `q[1]`, etc.) and classical bits (`c`).
