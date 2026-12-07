@@ -8,7 +8,7 @@ Explored core quantum behaviors through interactive Python practicals:
 * **Measurement Collapse:** Observing a qubit forces it to collapse into a single classical outcome (either 0 or 1) based on its probability.
 * **Entanglement:** Linked multiple qubits together so the state of one instantly determines the state of the other, regardless of physical distance—forming the backbone of quantum computing power.
 
-## 2. Superposition in OpenQASM (`superpostion.qasm`)
+## 2. Superposition in OpenQASM 
 Built and tested a single-qubit OpenQASM 3.0 program in **IBM Quantum Composer** to observe how different quantum gates prepare distinct states:
 
 ![Superposition Circuit](./superposition.png)
@@ -17,7 +17,7 @@ Built and tested a single-qubit OpenQASM 3.0 program in **IBM Quantum Composer**
 * **Equal Superposition (`H` gate):** Applies a Hadamard gate to split the qubit into an equal superposition, yielding a **50% `0` and 50% `1`** distribution upon measurement.
 * **Negative Superposition (`X` then `H`):** Flips the state first and then applies a Hadamard gate, still measuring **50% `0` and 50% `1`** while introducing a negative quantum phase.
 
-## 3. Bloch Sphere & Angle Rotations (`Bloch_sphere.qasm`)
+## 3. Bloch Sphere & Angle Rotations
 Visualized single-qubit state transitions as geometric rotations on the **3D Bloch Sphere**:
 
 ![Bloch Sphere Visualization](./bloch_sphere.png)
