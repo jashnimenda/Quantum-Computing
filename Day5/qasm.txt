@@ -1,0 +1,122 @@
+Day 4 Continuation
+
+//Practical 3:Two Qubit entanglement
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+cx q[0],q[1];
+c=measure q;
+
+
+//Practical 4: bell State
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+cx q[0],q[1];
+x q[0];
+//x q[1];
+//x q[0]; x q[1];
+c=measure q;
+
+
+//Practical 5: GHZ STATES
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+cx q[0],q[1];
+cx q[0],q[2];
+c=measure q;
+
+
+//Practical 6: Teleportation
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[1] c;
+ry(1.0) q[0];//secret 
+h q[1]; cx q[1],q[2];//bell pair
+cx q[0],q[1]; h q[0];//alice
+cx q[1],q[2]; cz q[0],q[2];//bob
+ry(-1.0) q[2];
+c[0]=measure q[2];
+
+
+Day 5: Quantum gates
+
+//practical 1: Individual gate circuits
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+//Use One gate at a time;
+//x,y,z,h,s or t
+t q[0];
+c=measure q;
+
+//Pracatical 2: Superposition Circuits
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+h q[1];
+h q[2];
+c=measure q;
+
+//Practical 3: CNOT Operations
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+cx q[0],q[1];
+c=measure q;
+
+//Practical 4: bell and GHZ circuit
+//bell state
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+cx q[0],q[1];
+c=measure q;
+
+//GHZ
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+cx q[0],q[1];
+cx q[0],q[2];
+c=measure q;
+
+//Practical 5: Controlled Operations
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+ch q[0],q[1];//controlled h
+c=measure q;
+//Toffoli (use qubit 3 and bit 3)
+//x q[0]; x q[1];
+//ccx q[0],q[1],q[2];
+
+//Practical 6:circuit depth and gates
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+cx q[0],q[1];
+cx q[1],q[2];
+h q[2];
+c=measure q;
