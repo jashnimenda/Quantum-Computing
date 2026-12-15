@@ -7,7 +7,7 @@ It combines quantum computing and classical computing to find near-optimal solut
 
 ## 2. What is QAOA?
 
-QAOA is a variational quantum algorithm that uses adjustable parameters (γ and β) to find good solutions to optimization problems.
+QAOA is a hybrid quantum algorithm that uses adjustable parameters (γ and β) to find good solutions to optimization problems.
 It is mainly used for:
 - Max-Cut Problem
 - Graph Optimization
