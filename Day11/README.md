@@ -1,4 +1,4 @@
-# Day 9 – QAOA (Quantum Approximate Optimization Algorithm) ⚛️
+# Day 11 – QAOA (Quantum Approximate Optimization Algorithm) ⚛️
 
 ## 1. Introduction
 
